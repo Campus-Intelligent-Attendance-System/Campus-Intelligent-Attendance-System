@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "校园智能考勤"
+    },
+    {
+      "name": "module_desc",
+      "value": "校园智能考勤系统模块"
+    },
+    {
+      "name": "entry_desc",
+      "value": "校园智能考勤主入口"
+    },
+    {
+      "name": "attendance_card",
+      "value": "今日考勤卡片"
+    },
+    {
+      "name": "attendance_card_desc",
+      "value": "展示今日课程考勤状态和待审批请假"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于定位围栏签到校验"
+    },
+    {
+      "name": "notice_reason",
+      "value": "用于推送考勤提醒与审批结果"
+    }
+  ]
+}
